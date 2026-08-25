@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¡Feliz Cumpleaños, Mi Amor!</title>
+  <style>
+    :root {
+      --bg-color: #0f172a;
+      --card-bg: #1e293b;
+      --accent: #f43f5e;
+      --text: #f8fafc;
+      --subtext: #94a3b8;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-color);
+      color: var(--text);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px 20px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      color: var(--accent);
+    }
+
+    .subtitle {
+      color: var(--subtext);
+      font-size: 1.1rem;
+    }
+
+    .music-player {
+      position: sticky;
+      top: 15px;
+      z-index: 100;
+      background: rgba(30, 41, 59, 0.9);
+      backdrop-filter: blur(10px);
+      padding: 10px 20px;
+      border-radius: 30px;
+      margin: 20px 0;
+      border: 1px solid rgba(255,255,255,0.1);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+
+    .timeline {
+      width: 90%;
+      max-width: 600px;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .card-caption {
+      padding: 20px;
+      font-size: 1rem;
+      line-height: 1.5;
+      color: #e2e8f0;
+      text-align: center;
+    }
+
+    .letter-section {
+      width: 90%;
+      max-width: 600px;
+      background: #00000033;
+      border: 1px solid var(--accent);
+      border-radius: 20px;
+      padding: 30px 25px;
+      margin: 60px 0 30px;
+      line-height: 1.8;
+      box-shadow: 0 0 30px rgba(244, 63, 94, 0.15);
+    }
+
+    .letter-title {
+      color: var(--accent);
+      text-align: center;
+      font-size: 1.8rem;
+      margin-bottom: 25px;
+    }
+
+    .letter-body p {
+      margin-bottom: 18px;
+      color: #cbd5e1;
+    }
+
+    .ws-btn {
+      display: inline-block;
+      background-color: #25d366;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 15px 30px;
+      border-radius: 30px;
+      margin: 30px 0 60px;
+      box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+      transition: background 0.3s;
+    }
+
+    .ws-btn:hover {
+      background-color: #1ea952;
+    }
+
+    footer {
+      padding-bottom: 30px;
+      color: var(--subtext);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Nuestra Historia</h1>
+    <p class="subtitle">Un pequeño recorrido por lo que fuimos, somos y seremos...</p>
+  </header>
+
+  <div class="music-player">
+    <audio controls loop>
+      <source src="Lasso - Hasta Ese Día.mp3" type="audio/mpeg">
+      Tu navegador no soporta el reproductor de audio.
+    </audio>
+  </div>
+
+  <main class="timeline">
+
+    <!-- Foto 1: Ella con flores (f11) -->
+    <div class="card">
+      <img src="f11.png" alt="Flores">
+      <div class="card-caption">Nadie es perfecto, pero qué buena suerte haberte encontrado a ti.</div>
+    </div>
+
+    <!-- Foto 2: Comiendo helado juntos (f3) -->
+    <div class="card">
+      <img src="f3.png" alt="Comiendo helado">
+      <div class="card-caption">Disfrutar de las cosas sencillas contigo siempre es y será mi mejor plan.</div>
+    </div>
+
+    <!-- Foto 3: Cita en restaurante / Sonriendo (f6) -->
+    <div class="card">
+      <img src="f6.png" alt="Cita juntos">
+      <div class="card-caption">No he sido el novio perfecto, pero basta con intentar cada día ser mejores el uno para el otro.</div>
+    </div>
+
+    <!-- Foto 4: Ella de rosado en restaurante (f13) -->
+    <div class="card">
+      <img src="f13.png" alt="Ella de rosado">
+      <div class="card-caption">Tu sonrisa me cambia el día por completo... jamás dudes de cuánto te amo.</div>
+    </div>
+
+    <!-- Foto 5: Foto familiar / día de sol (f12) -->
+    <div class="card">
+      <img src="f12.png" alt="Familia">
+      <div class="card-caption">Por compartir con la gente que queremos y seguir sumando recuerdos en el álbum del corazón.</div>
+    </div>
+
+    <!-- Foto 6: La casa de noche (f19) -->
+    <div class="card">
+      <img src="f19.png" alt="Casa de noche">
+      <div class="card-caption">Aunque el futuro a veces parezca lejano, cada día ponemos un granito de arena para construirlo.</div>
+    </div>
+
+    <!-- Foto 7: Comprando el tope de cocina (f117) -->
+    <div class="card">
+      <img src="f117.png" alt="Comprando el tope">
+      <div class="card-caption">Detrás de cada "ahora no puedo" hay un esfuerzo diario por salir adelante y darte todo lo que mereces.</div>
+    </div>
+
+    <!-- Foto 8: La cocina en obra / remodelación (f16) -->
+    <div class="card">
+      <img src="f16.png" alt="Remodelación de cocina">
+      <div class="card-caption">Paso a paso, trabajando mano a mano por nuestros sueños...</div>
+    </div>
+
+    <!-- Foto 9: La cocina terminada (f18) -->
+    <div class="card">
+      <img src="f18.png" alt="Cocina lista">
+      <div class="card-caption">...hasta ver nuestros proyectos volverse una hermosa realidad.</div>
+    </div>
+
+  </main>
+
+  <section class="letter-section">
+    <h2 class="letter-title">Carta para ti ❤️</h2>
+    <div class="letter-body">
+      <p>Sé que nuestra historia no ha sido fácil y que seguramente no ha sido la que soñaste, pero de lo que jamás quiero que dudes es de que <strong>TE AMO</strong> y me hace profundamente feliz que seas tú la persona que está a mi lado.</p>
+      <p>No he sido el novio perfecto, pero aprendí que nada tiene que ser perfecto para que funcione; basta con intentarlo con el corazón, las veces que sea necesario, para mejorar el uno para el otro.</p>
+      <p>Créeme que lo único que quiero es hacerte feliz. Sé que a veces no puedo brindarte todo lo que deseas; una vez yo también estuve en ese lugar, queriendo cosas que mi papá no podía darme, pero entendí que él me daba todo lo que podía. Hoy quiero que sepas que detrás de cada "ahora no puedo", hay alguien que se esfuerza todos los días para salir adelante y darte todo lo que te mereces.</p>
+      <p>Quiero verte brillar, verte reír, verte triunfar y convertirte en la gran profesional que sueñas ser. Quiero verte luchar por tus metas, despertar a tu lado cada mañana y, sobre todo, ver tu mano siempre junto a la mía. Juntos.</p>
+      <p>Quise reunir estas fotos porque cada una es un pedacito de lo que fuimos, lo que somos y lo que seremos. Aunque el futuro a veces parezca lejano, cada día ponemos un granito de arena para construirlo.</p>
+      <p>Espero hacerte muy feliz hoy y que este día sea inolvidable. Quiero seguir sumando miles de recuerdos a tu lado en el álbum de nuestro corazón.</p>
+      <p style="text-align: center; font-size: 1.2rem; color: var(--accent); margin-top: 30px;"><strong>¡Feliz cumpleaños, mi amor! Te amo.</strong></p>
+    </div>
+  </section>
+
+  <a href="https://api.whatsapp.com/send?phone=TU_NUMERO_DE_TELEFONO&text=¡Me%20encantó%20mi%20regalo!%20Te%20amo%20muchísimo" class="ws-btn" target="_blank">
+    Escríbeme al WhatsApp 📲
+  </a>
+
+  <footer>Hecho con ❤️ especialmente para ti</footer>
+
+</body>
+</html>
